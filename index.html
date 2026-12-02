@@ -1,0 +1,153 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Project: Multiverse</title><style>
+:root{color-scheme:dark;--bg:#090e18;--panel:#111e30;--cyan:#65d9f3;--red:#e62429;--paper:#f4e6cb;--gold:#e9b44c}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0,#16334a,transparent 55%),var(--bg);color:#e5edf5;font:15px system-ui,Arial,sans-serif;min-height:100vh}button,input,select{font:inherit}button,select,input{color:inherit;background:#17283b;border:1px solid #38536a;padding:10px;border-radius:4px}button{cursor:pointer}button:hover{border-color:var(--cyan);filter:brightness(1.2)}button:focus-visible,input:focus-visible{outline:2px solid var(--cyan)}.layout{display:grid;grid-template-columns:235px 1fr;min-height:100vh}aside{padding:25px 18px;border-right:1px solid #294258;background:#0b1523;position:sticky;top:0;height:100vh}small,.micro{color:var(--cyan);font:11px monospace;letter-spacing:1.6px}h1{font-size:clamp(35px,6vw,78px);font-weight:1000;font-style:italic;letter-spacing:-3px;margin:6px 0;color:var(--paper);line-height:1}h2,h3{margin:8px 0}nav{display:grid;gap:7px;margin-top:35px}nav button{text-align:left;border:0;background:transparent}nav button.active,.red{background:var(--red);color:white;font-weight:800}main{padding:32px;max-width:1500px;width:100%;margin:auto}.panel{background:linear-gradient(130deg,#14263a,#101a2a);border:1px solid #304a60;padding:20px;margin:16px 0;position:relative}.panel:before{content:'';position:absolute;left:-1px;top:-1px;width:15px;height:15px;border-top:2px solid var(--cyan);border-left:2px solid var(--cyan);pointer-events:none}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.stat{font-size:36px;font-weight:900}.bar{height:8px;background:#283748;margin:12px 0;overflow:hidden}.bar i{display:block;height:100%;background:repeating-linear-gradient(110deg,#65d9f3 0 12px,#2c8da8 12px 16px);transition:width .5s}.comic{background:radial-gradient(#17213118 1px,transparent 1px),var(--paper);background-size:6px 6px;color:#142031;border:4px solid #090e18;outline:1px solid #a99c87;padding:22px;box-shadow:6px 6px #03070e}.comic button{color:#142031;background:#fff2d6;border-color:#142031}.comic .red{background:var(--red);color:white}.tag{display:inline-block;background:var(--red);color:white;font-size:12px;font-weight:900;padding:5px 9px;transform:rotate(-1deg);letter-spacing:1px}.muted{color:#9baabb;font-size:13px}.comic .muted{color:#4b5965}.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.between{justify-content:space-between}.entry{border-bottom:1px solid #304256;padding:13px 0}.entry label{cursor:pointer}input[type=checkbox]{accent-color:var(--red);width:19px;height:19px;vertical-align:middle}.stars{display:inline-flex;gap:2px;align-items:center}.star{position:relative;padding:0;border:0;background:none!important;width:29px;height:34px;font-size:29px;color:#647080!important}.star span{position:absolute;left:0;top:0;color:var(--gold);overflow:hidden;pointer-events:none}.star b{position:absolute;inset:0;display:flex}.star b i{width:50%}.tile{border:1px solid #3c5269;background:#101b2c;padding:16px;min-height:180px;position:relative;overflow:hidden}.tile.open{border-color:var(--gold);background:radial-gradient(ellipse at 50% 20%,#574522,#111c2c 80%)}.symbol{font-size:52px;text-align:center;padding:15px;color:var(--cyan);text-shadow:0 0 16px #65d9f355}.open .symbol{color:var(--gold);text-shadow:0 0 22px #e9b44c88}.heroart{height:130px;display:grid;place-items:center;background:repeating-linear-gradient(135deg,#20364b 0 8px,#142538 8px 16px);border:2px solid #080e18;font-size:65px;color:var(--paper);text-shadow:4px 4px #000}.toast{position:fixed;bottom:25px;right:25px;background:var(--gold);color:#142031;padding:18px;border:3px solid #101926;box-shadow:5px 5px #000;z-index:10;font-weight:900;animation:pop .35s;max-width:90vw}@keyframes pop{from{transform:scale(.6) rotate(-5deg);opacity:0}to{transform:scale(1);opacity:1}}.scan{height:100px;position:relative;overflow:hidden;background:radial-gradient(ellipse,#163b52,transparent)}.scan svg{width:100%;height:100%}.scan path{stroke-dasharray:6 5;animation:flow 12s linear infinite}@keyframes flow{to{stroke-dashoffset:-100}}details{margin-top:8px}summary{cursor:pointer}.noanim *{animation:none!important;transition:none!important}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(max-width:750px){.layout{display:block}aside{position:static;height:auto;padding:14px}nav{display:flex;overflow:auto;margin-top:12px}nav button{white-space:nowrap}main{padding:15px}h1{letter-spacing:-1px}} 
+</style><body><div class="layout"><aside><div class="micro">S.H.I.E.L.D. // FAN ARCHIVE</div><h2 style="color:#fff;font-style:italic">PROJECT:<br><span style="color:var(--cyan)">MULTIVERSE</span></h2><nav id="nav"></nav><p class="muted">LOCAL TERMINAL<br>Без аккаунта · без облака</p></aside><main><div class="row between"><span class="micro">CLASSIFIED MULTIVERSAL DATABASE / 1.0</span><button id="sound">♪ Звук выкл.</button></div><div style="margin-top:20px"><span class="tag">PROJECT:</span><h1>MULTIVERSE</h1><div class="micro">EVERY HERO. EVERY WORLD. EVERY STORY.</div></div><div id="view"></div><footer class="muted" style="margin-top:30px">Неофициальный фан-проект. Marvel и персонажи принадлежат правообладателям. Графика — собственные абстрактные символы. Данные прогресса остаются в браузере.</footer></main></div><script>
+const raw=`cap|Первый мститель|2011|1|10
+iron|Железный человек|2008|1|40
+hulk|Невероятный Халк|2008|1|60
+iron2|Железный человек 2|2010|1|50
+thor|Тор|2011|1|70
+av|Мстители|2012|1|80
+iron3|Железный человек 3|2013|2|90
+thor2|Тор 2: Царство тьмы|2013|2|100
+cap2|Первый мститель: Другая война|2014|2|110
+gotg|Стражи Галактики|2014|2|120
+gotg2|Стражи Галактики 2|2017|3|130
+ultron|Мстители: Эра Альтрона|2015|2|150
+ant|Человек-муравей|2015|2|160
+civil|Первый мститель: Противостояние|2016|3|170
+widow|Чёрная вдова|2021|4|180
+panther|Чёрная Пантера|2018|3|190
+home|Человек-паук: Возвращение домой|2017|3|200
+strange|Доктор Стрэндж|2016|3|210
+rag|Тор: Рагнарёк|2017|3|230
+ant2|Человек-муравей и Оса|2018|3|240
+infinity|Мстители: Война бесконечности|2018|3|250
+marvel|Капитан Марвел|2019|3|30
+end|Мстители: Финал|2019|3|260
+far|Человек-паук: Вдали от дома|2019|3|310
+wanda|Ванда/Вижн|2021|4|280|9
+falcon|Сокол и Зимний солдат|2021|4|290|6
+loki1|Локи — сезон 1|2021|4|265|6
+what1|Что, если…? — сезон 1|2021|4|267|9
+shang|Шан-Чи и легенда десяти колец|2021|4|300
+eternal|Вечные|2021|4|320
+nohome|Человек-паук: Нет пути домой|2021|4|330
+hawk|Соколиный глаз|2021|4|340|6
+moon|Лунный рыцарь|2022|4|350|6
+strange2|Доктор Стрэндж: В мультивселенной безумия|2022|4|360
+ms|Мисс Марвел|2022|4|380|6
+thor4|Тор: Любовь и гром|2022|4|390
+she|Женщина-Халк: Адвокат|2022|4|370|9
+wolf|Ночной оборотень|2022|4|400|0|special
+wakanda|Чёрная Пантера: Ваканда навеки|2022|4|395
+holiday|Стражи Галактики: Праздничный спецвыпуск|2022|4|410|0|special
+ant3|Человек-муравей и Оса: Квантомания|2023|5|420
+gotg3|Стражи Галактики 3|2023|5|430
+secret|Секретное вторжение|2023|5|440|6
+loki2|Локи — сезон 2|2023|5|268|6
+marvels|Капитан Марвел 2|2023|5|450
+what2|Что, если…? — сезон 2|2023|5|269|9
+echo|Эхо|2024|5|345|5
+dead3|Дэдпул и Росомаха|2024|5|460
+agatha|Это всё Агата|2024|5|470|9
+what3|Что, если…? — сезон 3|2024|5|270|8
+cap4|Капитан Америка: Новый мир|2025|5|480
+dd4|Сорвиголова: Рождённый заново — сезон 1|2025|5|490|9
+thunder|Громовержцы*|2025|5|500
+ironheart|Железное сердце|2025|5|485|6
+ff|Фантастическая четвёрка: Первые шаги|2025|6|510
+eyes|Глаза Ваканды|2025|6|1|4
+zombies|Зомби Marvel|2025|6|520|4
+wonder|Чудо-человек|2026|6|530|8
+dd5|Сорвиголова: Рождённый заново — сезон 2|2026|6|540|8
+spider4|Человек-паук: Совершенно новый день|2026|6|550
+agentcarter|Агент Картер — короткометражка|2013|2|20|0|special
+consult|Консультант|2011|1|75|0|special
+hammer|Забавный случай на пути к молоту Тора|2011|1|65|0|special
+item47|Образец 47|2012|1|85|0|special
+king|Да здравствует король|2014|2|95|0|special
+groot1|Я есть Грут — сезон 1|2022|4|135|5
+groot2|Я есть Грут — сезон 2|2023|5|136|5
+x1|Люди Икс|2000|X-Men|3
+x2|Люди Икс 2|2003|X-Men|4
+x3|Люди Икс: Последняя битва|2006|X-Men|5
+xorig|Люди Икс: Начало. Росомаха|2009|X-Men|2
+xfirst|Люди Икс: Первый класс|2011|X-Men|1
+xw|Росомаха: Бессмертный|2013|X-Men|6
+xdays|Люди Икс: Дни минувшего будущего|2014|X-Men|7
+xap|Люди Икс: Апокалипсис|2016|X-Men|8
+xpho|Люди Икс: Тёмный Феникс|2019|X-Men|9
+logan|Логан|2017|X-Men|13
+dead1|Дэдпул|2016|X-Men|10
+dead2|Дэдпул 2|2018|X-Men|11
+mutants|Новые мутанты|2020|X-Men|12
+sp1|Человек-паук|2002|Raimi|1
+sp2|Человек-паук 2|2004|Raimi|2
+sp3|Человек-паук 3: Враг в отражении|2007|Raimi|3
+asp1|Новый Человек-паук|2012|Webb|1
+asp2|Новый Человек-паук: Высокое напряжение|2014|Webb|2
+venom|Веном|2018|Sony|1
+venom2|Веном 2|2021|Sony|2
+morbius|Морбиус|2022|Sony|3
+web|Мадам Паутина|2024|Sony|4
+venom3|Веном: Последний танец|2024|Sony|5
+kraven|Крейвен-охотник|2024|Sony|6
+verse1|Человек-паук: Через вселенные|2018|Анимация|1
+verse2|Человек-паук: Паутина вселенных|2023|Анимация|2
+x97|Люди Икс ’97|2024|Анимация|3|10
+friendly|Ваш дружелюбный сосед Человек-паук|2025|Анимация|4|10
+blade|Блэйд|1998|Legacy|1
+blade2|Блэйд 2|2002|Legacy|2
+blade3|Блэйд: Троица|2004|Legacy|3
+dare|Сорвиголова|2003|Legacy|4
+elektra|Электра|2005|Legacy|5
+fant4|Фантастическая четвёрка|2005|Legacy|6
+fant42|Фантастическая четвёрка: Вторжение Серебряного сёрфера|2007|Legacy|7
+fant43|Фантастическая четвёрка|2015|Legacy|8
+ghost|Призрачный гонщик|2007|Legacy|9
+ghost2|Призрачный гонщик 2|2012|Legacy|10
+pun|Каратель|2004|Legacy|11
+pun2|Каратель: Территория войны|2008|Legacy|12
+hulk03|Халк|2003|Legacy|13
+howard|Говард-утка|1986|Legacy|14
+pun89|Каратель|1989|Legacy|15
+dd1|Сорвиголова — сезон 1|2015|Defenders|1|13
+jj1|Джессика Джонс — сезон 1|2015|Defenders|2|13
+dd2|Сорвиголова — сезон 2|2016|Defenders|3|13
+lc1|Люк Кейдж — сезон 1|2016|Defenders|4|13
+if1|Железный кулак — сезон 1|2017|Defenders|5|13
+def|Защитники|2017|Defenders|6|8
+p1|Каратель — сезон 1|2017|Defenders|7|13
+jj2|Джессика Джонс — сезон 2|2018|Defenders|8|13
+lc2|Люк Кейдж — сезон 2|2018|Defenders|9|13
+if2|Железный кулак — сезон 2|2018|Defenders|10|10
+dd3|Сорвиголова — сезон 3|2018|Defenders|11|13
+p2|Каратель — сезон 2|2019|Defenders|12|13
+jj3|Джессика Джонс — сезон 3|2019|Defenders|13|13
+ac1|Агент Картер — сезон 1|2015|Marvel TV|1|8
+ac2|Агент Картер — сезон 2|2016|Marvel TV|2|10
+shield1|Агенты Щ.И.Т. — сезон 1|2013|Marvel TV|3|22
+shield2|Агенты Щ.И.Т. — сезон 2|2014|Marvel TV|4|22
+shield3|Агенты Щ.И.Т. — сезон 3|2015|Marvel TV|5|22
+shield4|Агенты Щ.И.Т. — сезон 4|2016|Marvel TV|6|22
+shield5|Агенты Щ.И.Т. — сезон 5|2017|Marvel TV|7|22
+shield6|Агенты Щ.И.Т. — сезон 6|2019|Marvel TV|8|13
+shield7|Агенты Щ.И.Т. — сезон 7|2020|Marvel TV|9|13
+inh|Сверхлюди|2017|Marvel TV|10|8
+run1|Беглецы — сезон 1|2017|Marvel TV|11|10
+run2|Беглецы — сезон 2|2018|Marvel TV|12|13
+run3|Беглецы — сезон 3|2019|Marvel TV|13|10
+cloak1|Плащ и Кинжал — сезон 1|2018|Marvel TV|14|10
+cloak2|Плащ и Кинжал — сезон 2|2019|Marvel TV|15|10
+legion1|Легион — сезон 1|2017|X-Men TV|1|8
+legion2|Легион — сезон 2|2018|X-Men TV|2|11
+legion3|Легион — сезон 3|2019|X-Men TV|3|8
+gift1|Одарённые — сезон 1|2017|X-Men TV|4|13
+gift2|Одарённые — сезон 2|2018|X-Men TV|5|16
+hel|Хелстром|2020|Marvel TV|16|10`;
+const D=raw.split('\n').map((l,i)=>{let [id,title,year,phase,order,ep,type]=l.split('|');return {id,title,year:+year,phase,order:+order,ep:+ep||0,type:type||(+ep?'series':'film'),main:/^\d+$/.test(phase),i}});const KEY='project-multiverse-v1';let S={done:{},ratings:{},sound:false,anim:true};try{let x=JSON.parse(localStorage.getItem(KEY));if(x)S={...S,...x}}catch(e){};let tab='home',sort='story',filter='all',search='',world='all',ac;const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const get=id=>D.find(d=>d.id===id),count=d=>d.ep?Array.from({length:d.ep},(_,i)=>!!S.done[d.id+':'+(i+1)]).filter(Boolean).length:+!!S.done[d.id],total=d=>d.ep||1,done=d=>count(d)===total(d),has=id=>get(id)&&done(get(id)),all=ids=>ids.every(has),main=D.filter(d=>d.main),extra=D.filter(d=>!d.main),pct=a=>Math.round(a.reduce((n,d)=>n+count(d),0)/Math.max(1,a.reduce((n,d)=>n+total(d),0))*100),completed=a=>a.filter(done).length;
+const A=[['reactor','Дуговой реактор','◉','Редкий',['iron']],['shield','Щит Капитана','⛨','Легендарный',['cap','cap2','civil']],['hammer','Мьёльнир','ϟ','Легендарный',['thor','thor2','rag']],['space','Камень Пространства','◆','Легендарный',['cap','av']],['mind','Камень Разума','◆','Легендарный',['av','ultron']],['reality','Камень Реальности','◆','Легендарный',['thor2']],['power','Камень Силы','◆','Легендарный',['gotg']],['time','Камень Времени','◆','Легендарный',['strange']],['soul','Камень Души','◆','Легендарный',['infinity']],['gauntlet','Перчатка Бесконечности','✊','Мифический',main.filter(d=>+d.phase<=3).map(d=>d.id)],['tempad','Темпад','⌚','Редкий',['loki1']],['darkhold','Дархолд','▤','Эпический',['wanda','strange2','agatha']],['eye','Глаз Агамотто','◈','Легендарный',['strange','strange2']],['helmet','Шлем Локи','♜','Легендарный',['loki1','loki2']],['rings','Десять колец','◎','Эпический',['shang']]];
+const H=[['ironhero','IRON MAN','Тони Старк','◉',['iron'],['iron','iron2','iron3']],['caphero','CAPTAIN AMERICA','Стив Роджерс','★',['cap'],['cap','cap2','civil']],['thorhero','THOR','Тор','ϟ',['thor'],['thor','thor2','rag','thor4']],['wandahero','SCARLET WITCH','Ванда Максимофф','✷',['wanda'],['wanda','strange2']],['spiderhero','SPIDER-MAN','Питер Паркер','✳',['home'],['home','far','nohome']],['lokih','LOKI','Локи','♜',['loki1'],['loki1','loki2']],['strangeh','DOCTOR STRANGE','Стивен Стрэндж','◈',['strange'],['strange','strange2']],['pantherh','BLACK PANTHER','Т’Чалла','⬟',['panther'],['panther','wakanda']],['widowh','BLACK WIDOW','Наташа Романофф','⌖',['widow'],['widow','av','ultron']],['deadpoolh','DEADPOOL','Уэйд Уилсон','✕',['dead1'],['dead1','dead2','dead3']],['wolverineh','WOLVERINE','Логан','爪',['x1'],['xorig','xw','logan']],['avh','AVENGERS','Команда','A',['av'],['av','ultron','infinity','end']]];
+const B=[['first','Первый контакт','Отметить любой проект',()=>D.some(done)],['assemble','Avengers, Assemble!','Четыре фильма о Мстителях',()=>all(['av','ultron','infinity','end'])],['iam','I Am Iron Man','Трилогия Железного человека',()=>all(['iron','iron2','iron3'])],['glorious','Glorious Purpose','Два сезона Локи',()=>all(['loki1','loki2'])],['spiders','Friendly Neighborhood','Все восемь сольных игровых фильмов Питера Паркера до 2022 года',()=>all(['sp1','sp2','sp3','asp1','asp2','home','far','nohome'])],...Array.from({length:6},(_,i)=>['phase'+(i+1),'Phase '+(i+1)+' Complete','Все проекты фазы '+(i+1),()=>main.filter(d=>+d.phase===i+1).every(done)]),['saga','Infinity Saga','Завершить фазы 1–3',()=>main.filter(d=>+d.phase<=3).every(done)],['secret1','████████','CLASSIFIED',()=>all(['loki2','what1','what2','what3']),true,'Beyond Time'],['secret2','████████','CLASSIFIED',()=>all(['blade','blade2','blade3','dead3']),true,'Daywalker'],['secret3','████████','CLASSIFIED',()=>all(['sp1','asp1','nohome','verse1']),true,'Spider-Verse']];
+const rewards=()=>[...A.filter(a=>all(a[4])).map(a=>a[0]),...H.filter(h=>all(h[4])).map(h=>h[0]),...H.filter(h=>all(h[5])).map(h=>h[0]+'plus'),...B.filter(b=>b[3]()).map(b=>b[0])];function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('Не удалось сохранить: экспортируй прогресс!')}document.body.classList.toggle('noanim',!S.anim);$('#sound').textContent=S.sound?'♪ Звук вкл.':'♪ Звук выкл.'}function beep(r=false){if(!S.sound)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume();(r?[392,523,659,784]:[440,660]).forEach((f,i)=>{let o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.09;o.frequency.value=f;g.gain.setValueAtTime(.035,t);g.gain.exponentialRampToValueAtTime(.001,t+.16);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+.18)})}catch(e){}}function toast(t){document.querySelector('.toast')?.remove();let e=document.createElement('div');e.className='toast';e.textContent=t;document.body.append(e);setTimeout(()=>e.remove(),3500)}function change(id,ep,val){let old=new Set(rewards()),d=get(id);if(ep)S.done[id+':'+ep]=val;else if(d.ep)for(let i=1;i<=d.ep;i++)S.done[id+':'+i]=val;else S.done[id]=val;save();let n=rewards().filter(x=>!old.has(x));beep(n.length>0);if(n.length)toast('NEW REWARD UNLOCKED! ×'+n.length);else if(val&&done(d))toast('MISSION COMPLETE!');render(true)}function rate(id,v){S.ratings[id]=v;save();render(true)}function stars(id){let v=S.ratings[id]||0;return '<span class="stars">'+[1,2,3,4,5].map(n=>`<button class="star" aria-label="${n} звёзд" onclick="rate('${id}',${n})">★<span style="width:${Math.max(0,Math.min(1,v-n+1))*100}%">★</span><b><i onclick="event.stopPropagation();rate('${id}',${n-.5})"></i><i></i></b></button>`).join('')+`<small style="letter-spacing:0">${v||'—'}</small><button onclick="rate('${id}',0)" title="Сброс оценки" style="padding:3px">×</button></span>`}function entry(d){return `<div class="entry"><div class="row between"><label><input type="checkbox" ${done(d)?'checked':''} onchange="change('${d.id}',0,this.checked)"> <b>${esc(d.title)}</b> <span class="muted">${d.year} · ${d.main?'Фаза '+d.phase:d.phase} · ${d.ep?count(d)+'/'+d.ep+' серий':d.type==='special'?'Спецвыпуск':'Фильм'}</span></label>${stars(d.id)}</div>${d.ep?`<details data-id="${d.id}"><summary>Эпизоды</summary>${Array.from({length:d.ep},(_,i)=>`<div class="row between" style="padding:5px 12px"><label><input type="checkbox" ${S.done[d.id+':'+(i+1)]?'checked':''} onchange="change('${d.id}',${i+1},this.checked)"> Серия ${i+1}</label>${stars(d.id+':'+(i+1))}</div>`).join('')}</details>`:''}</div>`}const tabs=[['home','⌂  Командный центр'],['timeline','▤  Хронология MCU'],['worlds','◎  Мультивселенная'],['vault','◇  Артефакты'],['heroes','★  Карточки героев'],['ach','✦  Достижения'],['profile','▥  Личное досье'],['settings','⚙  Настройки']];function go(t){tab=t;search='';filter='all';world='all';render();window.scrollTo(0,0)}function bar(a){return `<div class="bar"><i style="width:${pct(a)}%"></i></div>`}function xp(){return D.reduce((n,d)=>n+count(d)*(d.ep?20:100)+(d.ep&&done(d)?50:0),0)+rewards().length*50}const ranks=['Recruit','S.H.I.E.L.D. Agent','Special Operative','Avenger','Sorcerer Supreme','Multiversal Guardian','The Watcher','Living Tribunal','Eternity','One Above All'];function rank(){let thresholds=[0,500,1500,3000,5000,7500,10500,14500,19000,25000];return ranks[thresholds.filter(t=>xp()>=t).length-1]}function ordered(a){return [...a].sort((a,b)=>sort==='release'?a.year-b.year||a.i-b.i:sort==='phase'?+a.phase-+b.phase||a.year-b.year||a.i-b.i:a.order-b.order)}function render(keep=false){let opens=keep?[...document.querySelectorAll('details[open]')].map(e=>e.dataset.id):[];$('#nav').innerHTML=tabs.map(([id,n])=>`<button class="${tab===id?'active':''}" onclick="go('${id}')">${n}</button>`).join('');let v=$('#view');if(tab==='home'){let next=ordered(main).find(d=>!done(d));v.innerHTML=`<div class="grid"><div class="panel"><small>MCU COMPLETION</small><div class="stat">${pct(main)}%</div>${bar(main)}<div class="muted">${completed(main)} / ${main.length} проектов</div></div><div class="panel"><small>AGENT STATUS</small><h2>${rank()}</h2><div class="stat">${xp()} XP</div><div class="muted">${rewards().length} наград</div></div><div class="panel"><small>BEYOND MCU</small><div class="stat">${pct(extra)}%</div>${bar(extra)}<div class="muted">${completed(extra)} / ${extra.length} проектов</div></div></div><div class="comic"><span class="tag">NEXT MISSION / ${sort.toUpperCase()}</span><div class="row" style="margin:20px 0"><div class="heroart" style="width:120px;height:120px">${next?'✦':'★'}</div><div><h2 style="font-size:32px">${next?esc(next.title):'Маршрут завершён!'}</h2><div class="muted">${next?'Фаза '+next.phase+' · '+next.year:''}</div></div></div>${next?`${stars(next.id)}<div style="margin-top:12px"><button class="red" onclick="change('${next.id}',${next.ep?Array.from({length:next.ep},(_,i)=>i+1).find(i=>!S.done[next.id+':'+i]):0},true)">✓ ${next.ep?'Отметить следующую серию':'МИССИЯ ВЫПОЛНЕНА'}</button> <button onclick="go('timeline')">Открыть архив</button></div>`:''}</div><div class="panel"><small>MULTIVERSAL SCANNER</small><div class="scan"><svg viewBox="0 0 600 100"><path d="M0 50 H600 M110 50 Q180 50 230 10 H600 M260 50 Q320 50 380 90 H600" fill="none" stroke="#65d9f3" stroke-width="2"/><circle cx="110" cy="50" r="5" fill="#e62429"/><circle cx="260" cy="50" r="5" fill="#e9b44c"/><text x="12" y="40" fill="#65d9f3" font-size="12">EARTH-616</text><text x="450" y="25" fill="#65d9f3" font-size="12">VARIANTS</text></svg></div><button onclick="go('worlds')">Исследовать миры →</button></div><div class="grid"><div class="panel"><small>ARTIFACT VAULT</small><h2>${A.filter(a=>all(a[4])).length} / ${A.length}</h2><button onclick="go('vault')">Хранилище</button></div><div class="panel"><small>HERO COLLECTION</small><h2>${H.filter(h=>all(h[4])).length} / ${H.length}</h2><button onclick="go('heroes')">Коллекция</button></div></div>`}else if(tab==='timeline'||tab==='worlds'){let a=tab==='timeline'?main:extra;let groups=tab==='timeline'?['all','1','2','3','4','5','6']:['all',...new Set(extra.map(d=>d.phase))];v.innerHTML=`<div class="panel"><h2>${tab==='timeline'?'Хронология MCU':'Beyond the MCU'}</h2><p class="muted">${tab==='timeline'?'Порядок событий приблизительный для параллельных линий.':'Отдельный прогресс. Defenders — каноническая связанная ветка MCU; Marvel TV — отдельная спорная ветка.'}</p>${bar(a)}<div class="row"><input placeholder="Поиск проекта" id="search" value="${esc(search)}"><select id="sort"><option value="story">По событиям</option><option value="release">По году выхода</option>${tab==='timeline'?'<option value="phase">По фазам</option>':''}</select><select id="world">${groups.map(g=>`<option value="${esc(g)}">${g==='all'?'Все разделы':tab==='timeline'?'Фаза '+g:g}</option>`).join('')}${tab==='timeline'?'<option value="infinity">Сага Бесконечности</option><option value="multi">Сага Мультивселенной</option>':''}</select><select id="filter"><option value="all">Все</option><option value="todo">Не просмотрено</option><option value="done">Просмотрено</option><option value="series">Сериалы</option><option value="film">Фильмы</option><option value="special">Спецвыпуски</option></select></div><div id="entries"></div></div>`;$('#sort').value=sort;$('#world').value=world;$('#filter').value=filter;function list(){let rows=ordered(a).filter(d=>(world==='all'||d.phase===world||world==='infinity'&&+d.phase<=3||world==='multi'&&+d.phase>=4)&&(filter==='all'||filter==='todo'&&!done(d)||filter==='done'&&done(d)||filter===d.type)&&d.title.toLowerCase().includes(search.toLowerCase()));$('#entries').innerHTML=rows.map(entry).join('')||'<p>Ничего не найдено.</p>'}$('#search').oninput=e=>{search=e.target.value;list()};$('#sort').onchange=e=>{sort=e.target.value;list()};$('#world').onchange=e=>{world=e.target.value;list()};$('#filter').onchange=e=>{filter=e.target.value;list()};list()}else if(tab==='vault'){v.innerHTML=`<div class="panel"><h2>Collector’s Vault</h2><div class="grid">${A.map(a=>`<div class="tile ${all(a[4])?'open':''}"><div class="symbol">${all(a[4])?a[2]:'◇'}</div><small>${a[3]}</small><h3>${a[1]}</h3><div class="muted">${all(a[4])?'АРТЕФАКТ ПОЛУЧЕН':a[4].length>5?'Завершить Сагу Бесконечности':a[4].map(id=>get(id).title).join(' · ')}</div></div>`).join('')}</div></div>`}else if(tab==='heroes'){v.innerHTML=`<div class="panel"><h2>Hero Collection</h2><div class="grid">${H.map(h=>{let ok=all(h[4]),plus=all(h[5]);return `<button class="tile ${plus?'open':''}" style="text-align:left" onclick="toast('${ok?esc(h[2])+' · '+(plus?'LEGENDARY':'RARE'):'CLASSIFIED'}')"><div class="heroart">${ok?h[3]:'?'}</div><small>${plus?'LEGENDARY':ok?'RARE':'CLASSIFIED'}</small><h3>${ok?h[1]:'████████'}</h3><div class="muted">${ok?h[2]:'Не разблокировано'}</div></button>`}).join('')}</div></div>`}else if(tab==='ach'){v.innerHTML=`<div class="panel"><h2>Achievements</h2>${B.map(b=>`<div class="entry row"><span style="font-size:30px;color:${b[3]()?'#e9b44c':'#69788a'}">${b[3]()?'★':'◇'}</span><div><b>${b[3]()&&b[4]?b[5]:b[1]}</b><div class="muted">${b[3]()?'UNLOCKED':b[2]}</div></div></div>`).join('')}</div>`}else if(tab==='profile'){let rated=D.filter(d=>S.ratings[d.id]);v.innerHTML=`<div class="panel"><h2>Agent dossier</h2><div class="stat">${rank()}</div><p>${xp()} XP · ${completed(D)} завершённых проектов · ${D.filter(d=>d.ep).reduce((n,d)=>n+count(d),0)} серий</p><p>Средняя оценка проектов: ${rated.length?(rated.reduce((n,d)=>n+S.ratings[d.id],0)/rated.length).toFixed(2):'—'}</p><h3>Лучшие проекты</h3>${rated.sort((a,b)=>S.ratings[b.id]-S.ratings[a.id]).slice(0,10).map(d=>`<div class="entry">${esc(d.title)} · ★ ${S.ratings[d.id]}</div>`).join('')}</div>`}else{v.innerHTML=`<div class="panel"><h2>Настройки терминала</h2><p><label><input type="checkbox" ${S.anim?'checked':''} onchange="S.anim=this.checked;save()"> Анимации</label></p><p><label><input type="checkbox" ${S.sound?'checked':''} onchange="S.sound=this.checked;save()"> Звуки</label></p><div class="row"><button onclick="exportData()">Экспорт JSON</button><button onclick="document.querySelector('#file').click()">Импорт JSON</button><input id="file" type="file" accept=".json,application/json" hidden onchange="importData(this)"><button onclick="if(confirm('Удалить весь локальный прогресс?')){S.done={};S.ratings={};save();render()}">Сбросить прогресс</button></div><p class="muted">Импорт заменяет текущий прогресс. Перед импортом сделай резервную копию.</p><p class="muted">Каталог v1.0: ${D.length} записей. Порядок событий ориентировочный; выпуски одного года не всегда отсортированы по точной дате. Не все ретро и анимационные проекты включены.</p></div>`}opens.forEach(id=>{let e=document.querySelector('details[data-id="'+id+'"]');if(e)e.open=true})}function exportData(){let a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify({version:1,...S},null,2)],{type:'application/json'}));a.href=u;a.download='multiverse-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}async function importData(el){try{let x=JSON.parse(await el.files[0].text());if(x.version!==1||!x.done||!x.ratings||typeof x.done!=='object'||typeof x.ratings!=='object')throw Error();let keys=new Set(D.flatMap(d=>[d.id,...Array.from({length:d.ep},(_,i)=>d.id+':'+(i+1))]));let d={},r={};for(let [k,v] of Object.entries(x.done))if(keys.has(k)&&typeof v==='boolean')d[k]=v;for(let [k,v] of Object.entries(x.ratings))if(keys.has(k)&&typeof v==='number'&&v>=0&&v<=5&&v*2%1===0)r[k]=v;if(!confirm('Заменить текущий прогресс импортированным?'))return;S={done:d,ratings:r,sound:!!x.sound,anim:x.anim!==false};save();render();toast('Данные восстановлены')}catch(e){toast('Не удалось импортировать файл')}finally{el.value=''}}$('#sound').onclick=()=>{S.sound=!S.sound;save();beep();if(tab==='settings')render()};save();render();
+</script></body></html>
